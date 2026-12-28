@@ -19,7 +19,7 @@
 ## 👨‍💻 About Me
 
 ```yaml
-name: Yash Thakur
+name: KARTIKEYA SINGH
 education: B.Tech Computer Science Engineering
 role: Full-Stack Developer | AI & ML Enthusiast
 
