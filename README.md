@@ -9,6 +9,14 @@
   alt="Kartikeya Singh - Developer Banner"
 />
 
+<div align="center">
+
+### ✨ "Make Your Mark, Create Your Path."
+
+<em>Dream boldly. Build relentlessly. Leave an impact.</em>
+
+</div>
+
 </div>
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
