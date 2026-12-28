@@ -1,7 +1,15 @@
  <div align="center">
 
 <!-- ANIMATED HEADER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=210&section=header&text=Yash%20Thakur&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=17&descAlignY=58&animation=fadeIn" />
+<div align="center">
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=210&section=header&text=Kartikeya%20Singh&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn"
+  width="100%"
+  alt="Kartikeya Singh - Developer Banner"
+/>
+</div>
+
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
