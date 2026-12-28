@@ -8,9 +8,8 @@
   width="100%"
   alt="Kartikeya Singh - Developer Banner"
 />
+
 </div>
-
-
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/DenverCoder1/readme-typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+Artificial+Intelligence;Learning+Machine+Learning+%26+Deep+Learning;Developing+Full-Stack+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
