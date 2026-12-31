@@ -9,13 +9,13 @@
   alt="Kartikeya Singh - Developer Banner"
 />
 
-<!-- <div align="center">
+<div align="center">
 
 ### ✨ "Make Your Mark, Create Your Path."
 
 <em>Dream boldly. Build relentlessly. Leave an impact.</em>
 
-</div> -->
+</div>
 
 </div>
 <!-- TYPING ANIMATION -->
