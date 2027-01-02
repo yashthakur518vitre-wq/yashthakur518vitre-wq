@@ -8,13 +8,11 @@
   width="100%"
   alt="Kartikeya Singh - Developer Banner"
 />
-
 <div align="center">
 
 ### ✨ "Make Your Mark, Create Your Path."
 
 <em>Dream boldly. Build relentlessly. Leave an impact.</em>
-
 </div>
 
 </div>
